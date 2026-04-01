@@ -54,6 +54,7 @@ public class MahasiswaBerprestasi15 {
                 j--;
             }
             listMhs[j] = temp;
+            
         }
     }
 }

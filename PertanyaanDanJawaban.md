@@ -22,4 +22,4 @@ Jika salah satu syarat tidak terpenuhi, perulangan berhenti dan elemen temp disi
     B. Setiap kali perulangan i selesai satu putaran, satu elemen terbesar sudah berada di posisi akhir yang benar dan tidak perlu dibandingkan lagi. Jadi range perbandingan j dikurangi sebanyak i setiap tahapnya agar tidak memproses elemen yang sudah terurut.
     c. Perulangan i berlangsung 49 kali (dari i=0 sampai i=48, karena syaratnya i < 50-1). Jumlah tahap bubble sort yang ditempuh juga 49 tahap.
 
-2. modifikasi DONE
+2. modifikasi DONE.

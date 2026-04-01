@@ -19,5 +19,6 @@ public class Mahasiswa15 {
         System.out.println("NIM: " + nim);
         System.out.println("IPK: " + ipk);
         System.out.println("Kelas: " + kelas);
+        
     }
 }

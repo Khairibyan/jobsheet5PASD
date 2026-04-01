@@ -38,5 +38,6 @@ public class MahasiswaDemo15 {
         list.tampil();
 
         sc.close();
+        
     }
 }
